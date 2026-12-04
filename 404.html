@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DreamSaver · Portal Álmico</title>
+<link rel="canonical" href="https://dreamsaverapp.com/">
+<meta http-equiv="refresh" content="0;url=https://dreamsaverapp.com/">
+<style>html,body{height:100%;margin:0;background:#120a22;color:#e8e0f5;font:16px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;text-align:center}a{color:#c9b6ff}</style></head>
+<body><p>DreamSaver tiene nueva dirección.<br><a id="l" href="https://dreamsaverapp.com/">Ir a dreamsaverapp.com</a></p>
+<script>
+(function(){var u="https://dreamsaverapp.com"+location.pathname.replace(/^\/(?!$)/,"/")+location.search+location.hash;
+document.getElementById("l").href=u;
+if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})}).catch(function(){});}
+if(window.caches){caches.keys().then(function(k){k.forEach(function(n){caches.delete(n)})}).catch(function(){});}
+setTimeout(function(){location.replace(u)},150);})();
+</script></body></html>
